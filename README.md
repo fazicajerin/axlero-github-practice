@@ -1,19 +1,10 @@
-
 # Axlero GitHub Practice
 
-## About
-This is my sample project to practise Git, GitHub, and Clean Architecture.
-
-## Technologies
-- HTML
-- CSS
-- JavaScript
-- Node.js
-- Git and GitHub
+My first Git and GitHub practice project.
 
 ## Learning Goals
-- Understand Git commands
-- Create branches
-- Make commits
-- Push code to GitHub
-- Follow Conventional Commits
+- Git basics
+- GitHub repository
+- Branch creation
+- Commit and push
+- Team collaboration
